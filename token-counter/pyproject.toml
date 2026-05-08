@@ -1,0 +1,9 @@
+[project]
+name = "token-counter"
+version = "0.1.0"
+description = "Estimate token count for PDFs sent to Claude's API"
+requires-python = ">=3.10"
+dependencies = ["anthropic>=0.96.0", "pymupdf>=1.23"]
+
+[project.scripts]
+token-counter = "token_counter:main"
